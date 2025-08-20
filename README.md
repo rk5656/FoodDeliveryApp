@@ -1,2 +1,2 @@
 # FoodDeliveryApp
-Food delivery app using JEE, JSP and MySQL
+Food delivery app using JEE, JSP and MySQL using Maven 
